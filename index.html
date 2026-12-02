@@ -1,0 +1,383 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foodie – Delicious food, delivered to you</title>
+  <meta name="description" content="Order from your favourite restaurants and get fresh, hot meals delivered fast.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo" id="top">Foodie</a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#restaurants">Restaurants</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#app">App</a></li>
+        </ul>
+
+        <div class="auth">
+          <a href="#signup" class="btn btn-outline">Login</a>
+          <a href="#signup" class="btn btn-solid">Sign Up</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+
+        <div class="hero-copy">
+          <h1 id="hero-title">Delicious food, delivered to you</h1>
+          <p>Order from your favourite restaurants and get your meal delivered fast, fresh and hot. Discover the best food in your city with Foodie.</p>
+          <a href="#restaurants" class="btn btn-solid btn-lg">Order Now</a>
+        </div>
+
+        <img
+          class="hero-img"
+          src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85"
+          alt="Fresh and colourful healthy food bowl"
+          width="600"
+          height="520"
+        >
+      </div>
+
+      <div class="container">
+        <form class="search-bar" action="#restaurants" role="search" aria-label="Find food near you">
+          <label for="loc" class="sr-only">Your location</label>
+          <input id="loc" type="text" placeholder="Enter your location" required>
+
+          <label for="cat" class="sr-only">Category</label>
+          <select id="cat">
+            <option>All Categories</option>
+            <option>Pizza</option>
+            <option>Burgers</option>
+            <option>Sushi</option>
+            <option>Indian</option>
+            <option>Chinese</option>
+            <option>Desserts</option>
+          </select>
+
+          <button type="submit" class="btn btn-solid">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="section alt">
+      <div class="container">
+        <h2>Browse by Category</h2>
+
+        <ul class="category-grid">
+          <li><a href="#menu"><span>🍕</span>Pizza</a></li>
+          <li><a href="#menu"><span>🍔</span>Burgers</a></li>
+          <li><a href="#menu"><span>🍣</span>Sushi</a></li>
+          <li><a href="#menu"><span>🍛</span>Indian</a></li>
+          <li><a href="#menu"><span>🍜</span>Chinese</a></li>
+          <li><a href="#menu"><span>🧁</span>Desserts</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FEATURED RESTAURANTS -->
+    <section id="restaurants" class="section">
+      <div class="container">
+        <h2>Featured Restaurants</h2>
+
+        <div class="card-grid">
+
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85"
+              alt="Fresh Italian pizza"
+              loading="lazy"
+              width="600"
+              height="400"
+            >
+            <div class="card-body">
+              <h3>Pizza Palace</h3>
+              <p class="muted">Pizza, Italian</p>
+              <p class="rating">★ 4.8</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85"
+              alt="Delicious double cheeseburger"
+              loading="lazy"
+              width="600"
+              height="400"
+            >
+            <div class="card-body">
+              <h3>Burger Hub</h3>
+              <p class="muted">Burgers, Fast Food</p>
+              <p class="rating">★ 4.6</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=800&q=85"
+              alt="Japanese sushi platter"
+              loading="lazy"
+              width="600"
+              height="400"
+            >
+            <div class="card-body">
+              <h3>Sushi World</h3>
+              <p class="muted">Sushi, Japanese</p>
+              <p class="rating">★ 4.7</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=85"
+              alt="Indian curry served with rice"
+              loading="lazy"
+              width="600"
+              height="400"
+            >
+            <div class="card-body">
+              <h3>Spice Route</h3>
+              <p class="muted">Indian, Curry</p>
+              <p class="rating">★ 4.5</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR MENU -->
+    <section id="menu" class="section alt">
+      <div class="container">
+        <h2>Popular Menu Items</h2>
+
+        <div class="tabs">
+          <input type="radio" name="tab" id="t-all" checked>
+          <label for="t-all">All</label>
+
+          <input type="radio" name="tab" id="t-pizza">
+          <label for="t-pizza">Pizza</label>
+
+          <input type="radio" name="tab" id="t-burger">
+          <label for="t-burger">Burgers</label>
+
+          <input type="radio" name="tab" id="t-sushi">
+          <label for="t-sushi">Sushi</label>
+
+          <ul class="menu-grid">
+
+            <li class="dish pizza">
+              <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=200&q=85" alt="Margherita pizza" width="64" height="64" loading="lazy">
+              <div>
+                <h3>Margherita</h3>
+                <p class="muted">Tomato, mozzarella, basil</p>
+              </div>
+              <strong>₹249</strong>
+            </li>
+
+            <li class="dish burger">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=200&q=85" alt="Classic cheeseburger" width="64" height="64" loading="lazy">
+              <div>
+                <h3>Classic Cheeseburger</h3>
+                <p class="muted">Beef patty, cheddar, pickles</p>
+              </div>
+              <strong>₹199</strong>
+            </li>
+
+            <li class="dish sushi">
+              <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=200&q=85" alt="Salmon sushi" width="64" height="64" loading="lazy">
+              <div>
+                <h3>Salmon Nigiri (8 pc)</h3>
+                <p class="muted">Fresh salmon, sushi rice</p>
+              </div>
+              <strong>₹449</strong>
+            </li>
+
+            <li class="dish pizza">
+              <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=200&q=85" alt="Pepperoni pizza" width="64" height="64" loading="lazy">
+              <div>
+                <h3>Pepperoni Feast</h3>
+                <p class="muted">Pepperoni, mozzarella</p>
+              </div>
+              <strong>₹329</strong>
+            </li>
+
+            <li class="dish burger">
+              <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=200&q=85" alt="Spicy chicken burger" width="64" height="64" loading="lazy">
+              <div>
+                <h3>Spicy Chicken Burger</h3>
+                <p class="muted">Crispy chicken, chilli mayo</p>
+              </div>
+              <strong>₹229</strong>
+            </li>
+
+            <li class="dish sushi">
+              <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=200&q=85" alt="Japanese dragon roll sushi" width="64" height="64" loading="lazy">
+              <div>
+                <h3>Dragon Roll</h3>
+                <p class="muted">Prawn tempura, avocado</p>
+              </div>
+              <strong>₹499</strong>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO OFFERS -->
+    <section id="offers" class="section promo">
+      <div class="container">
+        <h2>Promo Offers</h2>
+
+        <ul class="offer-grid">
+          <li>🎉 Get 30% OFF on your first order!</li>
+          <li>🚚 Free delivery on orders above ₹499</li>
+          <li>🍔 Buy 1 Get 1 Free on Burgers every Friday</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <h2>What Our Customers Say</h2>
+
+        <div class="test-grid">
+          <figure class="quote">
+            <img src="images/u1.svg" alt="Portrait of Sarah M." width="64" height="64" loading="lazy">
+            <p class="stars">★★★★★</p>
+            <blockquote>Foodie makes ordering food so easy and quick! The delivery is always on time and the food is hot.</blockquote>
+            <figcaption>Sarah M.</figcaption>
+          </figure>
+
+          <figure class="quote">
+            <img src="images/u2.svg" alt="Portrait of James L." width="64" height="64" loading="lazy">
+            <p class="stars">★★★★★</p>
+            <blockquote>Great selection of restaurants and amazing offers. Highly recommend to all food lovers!</blockquote>
+            <figcaption>James L.</figcaption>
+          </figure>
+
+          <figure class="quote">
+            <img src="images/u3.svg" alt="Portrait of Priya S." width="64" height="64" loading="lazy">
+            <p class="stars">★★★★★</p>
+            <blockquote>The app is super user-friendly and the customer support is fantastic. Love Foodie!</blockquote>
+            <figcaption>Priya S.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ AND SIGNUP -->
+    <section id="app" class="section alt">
+      <div class="container two-col">
+
+        <div>
+          <h2>Common Questions</h2>
+
+          <details open>
+            <summary>How fast is delivery?</summary>
+            <p>Most orders arrive within 30–45 minutes, depending on distance and traffic.</p>
+          </details>
+
+          <details>
+            <summary>Can I track my order?</summary>
+            <p>Yes. Live tracking is available from checkout until your food arrives.</p>
+          </details>
+
+          <details>
+            <summary>Which payment methods are accepted?</summary>
+            <p>Cards, UPI, wallets and cash on delivery in selected areas.</p>
+          </details>
+        </div>
+
+        <aside id="signup">
+          <form class="signup" action="#" method="post">
+            <h2>Create your account</h2>
+
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Jane Doe" required autocomplete="name">
+
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+
+            <label for="pw">Password</label>
+            <input id="pw" name="pw" type="password" placeholder="At least 8 characters" minlength="8" required>
+
+            <button type="submit" class="btn btn-solid btn-block">Sign Up</button>
+          </form>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div>
+        <a href="#top" class="logo">Foodie</a>
+        <p>Fast, fresh food from the restaurants you love.</p>
+      </div>
+
+      <nav aria-label="Footer">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Partner with us</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:hello@foodie.example">hello@foodie.example</a></li>
+          <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2>Follow us</h2>
+        <ul class="social">
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="X (Twitter)">X</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="copy">© 2026 Foodie. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
